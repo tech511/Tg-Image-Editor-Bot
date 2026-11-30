@@ -41,8 +41,8 @@ def _custom(data):
 def main_kb():
     return _kb(
         [_b("✂️ " + tiny("crop"), "nav:crop"), _b("📐 " + tiny("resize"), "nav:resize")],
-        [_b("🎛 " + tiny("color adjustment"), "nav:color"), _b("🎨 " + tiny("filters"), "nav:filter")],
-        [_b("🔃 " + tiny("rotate"), "nav:rot")],
+        [_b("🎛 " + tiny("color adjustment"), "nav:color")],
+        [_b("🔃 " + tiny("rotate"), "nav:rot"), _b("🎨 " + tiny("filters"), "nav:filter")],
         [_b("💧 " + tiny("watermark"), "nav:wm")],
         [_b("↩️ " + tiny("undo"), "ctl:undo"), _b("🔄 " + tiny("reset"), "ctl:reset")],
         [_b("💾 " + tiny("save"), "ctl:save"), _b("❌ " + tiny("close"), "ctl:close")],
