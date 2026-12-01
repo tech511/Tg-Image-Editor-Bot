@@ -20,7 +20,7 @@ def _start_kb() -> InlineKeyboardMarkup:
     return InlineKeyboardMarkup(inline_keyboard=[
         [Btn(text="📖 " + tiny("help"), callback_data="st:help"),
          Btn(text="ℹ️ " + tiny("about"), callback_data="st:about")],
-        [Btn(text="📢 " + tiny("update channel"), url=config.UPDATE_CHANNEL_URL),
+        [Btn(text="📢" + tiny("update channel"), url=config.UPDATE_CHANNEL_URL),
          Btn(text="❌ " + tiny("close"), callback_data="st:close")],
     ])
 
