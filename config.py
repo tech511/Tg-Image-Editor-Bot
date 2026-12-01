@@ -70,7 +70,10 @@ ABOUT_CAPTION = _text(
     "ABOUT_CAPTION",
     f"ℹ️ <b>{tiny('about')}</b>\n\n"
     f"{tiny('tg image lab is a light, button-based image editor.')}\n"
-    f"{tiny('built with python, aiogram 3 and pillow.')}",
+    f"{tiny('language: python')}",
+    f"{tiny('library: aiogram')}",
+    f"{tiny('engine: pillow')}",
+    f"{tiny('database: mongodb')}",   
 )
 
 # ---- Resource & session limits ----
